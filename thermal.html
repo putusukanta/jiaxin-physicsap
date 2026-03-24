@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Thermal Physics</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="tab-bar">
+        <a href="index.html" class="tab">Home</a>
+        <a href="static.html" class="tab">Static Electricity</a>
+        <a href="magnetism.html" class="tab">Magnetism</a>
+        <a href="force.html" class="tab">Force & Momentum</a>
+        <a href="thermal.html" class="tab active">Thermal Physics</a>
+        <a href="references.html" class="tab">References</a>
+    </div>
+
+    <!-- HERO -->
+    <div class="hero-electric thermal-bg">
+        <h1 class="glow-text">Thermal Physics</h1>
+        <a href="#start" class="start-btn">Start Learning</a>
+
+        <div class="floating" style="top:20%; left:10%;">🔥</div>
+        <div class="floating" style="top:60%; left:30%;">🌡️</div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content electric-bg" id="start">
+
+        <!-- Definition -->
+        <div class="card">
+            <h2>Definition</h2>
+            <img src="definition-thermal.png" class="card-img">
+            <p>
+                Thermal physics is the study of heat, temperature, and how energy moves between objects.
+            </p>
+        </div>
+
+        <!-- Thermal Expansion -->
+        <div class="card">
+            <h2>Thermal Expansion</h2>
+
+            <p>
+                The increase in a material's volume, area, or length due to rising temperatures is caused by molecules moving faster and taking up more space.
+            </p>
+
+            <h3>States of Matter</h3>
+            <img src="states-of-matter (1).png" class="card-img">
+            <ul>
+                <li><b>Solid:</b> High density, regular pattern, vibrate in fixed position, low energy</li>
+                <li><b>Liquid:</b> Medium density, random arrangement, move around each other, higher energy</li>
+                <li><b>Gas:</b> Low density, random arrangement, move freely, highest energy</li>
+            </ul>
+        </div>
+
+        <!-- Brownian Motion -->
+        <div class="card">
+            <h2>Brownian Motion</h2>
+            <img src="brownian-motion.png" class="card-img">
+            <p>
+                Random movement of particles in liquid or gas caused by collisions with smaller particles.
+            </p>
+        </div>
+
+        <!-- Temperature -->
+        <div class="card">
+            <h2>Temperature</h2>
+            <img src="temperature.webp" class="card-img">
+            <p>
+                A physical quantity that shows how hot or cold an object is.
+            </p>
+
+            <h3>Conversions</h3>
+            <ul>
+                <li><b>Celsius to Kelvin:</b> X°C = X + 273 K</li>
+                <li>Example: 27°C = 300 K</li>
+
+                <li><b>Celsius to Fahrenheit:</b> X°C = (9/5 × X) + 32°F</li>
+                <li>Example: 25°C = 77°F</li>
+            </ul>
+        </div>
+
+        <div class="card">
+    <h2>Temperature Calculator</h2>
+
+    <div class="temp-calculator">
+        <input type="number" id="tempInput" placeholder="Enter temperature">
+
+        <select id="conversionType">
+            <option value="CtoK">Celsius → Kelvin</option>
+            <option value="CtoF">Celsius → Fahrenheit</option>
+            <option value="KtoC">Kelvin → Celsius</option>
+            <option value="FtoC">Fahrenheit → Celsius</option>
+        </select>
+
+        <button onclick="convertTemp()">Convert</button>
+
+        <p id="result"></p>
+    </div>
+</div>
+
+        <!-- Temp vs Energy -->
+        <div class="card">
+            <h2>Temperature vs Thermal Energy</h2>
+            <img src="temperature-thermal.jpg" class="card-img">
+            <ul>
+                <li><b>Temperature:</b> Average kinetic energy</li>
+                <li><b>Thermal Energy:</b> Total kinetic energy</li>
+            </ul>
+        </div>
+
+        <!-- Heating -->
+        <div class="card">
+            <h2>What Happens When Heated?</h2>
+            <img src="when-heated.jpg" class="card-img">
+            <ul>
+                <li>Temperature increases</li>
+                <li>Molecules move faster</li>
+            </ul>
+        </div>
+
+        <!-- Formulas -->
+        <div class="card">
+            <h2>Important Formulas</h2>
+
+            <h3>Thermal Expansion (Solid)</h3>
+            <img src="thermal-expansion.png" class="card-img">
+            <ul>
+                <li>ΔL = L₀ × α × ΔT</li>
+                <li>L₀ = initial length</li>
+                <li>α = coefficient</li>
+                <li>ΔT = temperature change</li>
+            </ul>
+
+            <h3>Gas Pressure</h3>
+            <img src="gas-pressure.png" class="card-img">
+            <ul>
+                <li>P₁ / T₁ = P₂ / T₂</li>
+            </ul>
+        </div>
+
+        <!-- Heat Transfer -->
+        <div class="card">
+            <h2>Heat Transfer</h2>
+
+            <p>Heat is energy transferred due to temperature difference.</p>
+            <img src="types-heat-transfer.jpg" class="card-img">
+            <p>Example of each heat transfer type:</p>
+            <ul>
+                <li><b>Conduction:</b> Touching a hot metal pot</li>
+                <li><b>Convection:</b> The sun heat rays</li>
+                <li><b>Radiation:</b> Heat from the Sun</li>
+            </ul>
+        </div>
+
+        <!-- SHC -->
+        <div class="card">
+            <h2>Specific Heat Capacity (SHC)</h2>
+            <img src="SHC.webp" class="card-img">
+            <p>Energy needed to raise 1 kg by 1°C</p>
+
+            <ul>
+                <li>E = m × c × ΔT</li>
+                <li>m = mass</li>
+                <li>c = SHC</li>
+                <li>ΔT = temperature change</li>
+            </ul>
+        </div>
+
+        <!-- SLH -->
+        <div class="card">
+            <h2>Specific Latent Heat (SLH)</h2>
+            <img src="SLH.png" class="card-img">
+            <p>Energy needed to change state without temperature change</p>
+
+            <ul>
+                <li>E = m × L</li>
+                <li>Temperature stays constant</li>
+            </ul>
+        </div>
+
+        <!-- QUIZ -->
+        <div class="card" id="quizCard">
+            <h2>Mini Quiz</h2>
+
+            <p>What is heat?</p>
+
+            <button onclick="checkAnswer(this, 'correct')">Energy transfer due to temperature difference</button>
+            <button onclick="checkAnswer(this, 'wrong')">Light energy</button>
+            <button onclick="checkAnswer(this, 'wrong')">Sound energy</button>
+
+            <p id="result"></p>
+        </div>
+
+        <div class="card">
+    <h2>Handout</h2>
+
+    <div class="pdf-container">
+        <iframe src="thermal-physics-theory.pdf"></iframe>
+    </div>
+    <a href="thermal-physics-theory.pdf" download class="start-btn">
+        Download Handout 📄
+    </a>
+    </div>
+
+        <!-- VIDEOS -->
+        <div class="card">
+            <h2>Watch Videos</h2>
+
+            <h3>Thermal Expansion</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/3NWZe2XxFmk" allowfullscreen></iframe>
+            </div>
+
+            <h3>Heat Transfer</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/rUnABMRPzvg" allowfullscreen></iframe>
+            </div>
+
+            <h3>Specific Heat Capacity</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/LUHGFLR2p8k" allowfullscreen></iframe>
+            </div>
+
+            <h3>Specific Latent Heat</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/VFwf1JldiJA" allowfullscreen></iframe>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SCRIPT -->
+
+    <script>
+function convertTemp() {
+    let input = parseFloat(document.getElementById("tempInput").value);
+    let type = document.getElementById("conversionType").value;
+    let result = document.getElementById("result");
+
+    if (isNaN(input)) {
+        result.innerText = "Please enter a valid number.";
+        return;
+    }
+
+    let output;
+
+    if (type === "CtoK") {
+        output = input + 273;
+        result.innerText = `${input}°C = ${output} K`;
+    }
+    else if (type === "CtoF") {
+        output = (9/5 * input) + 32;
+        result.innerText = `${input}°C = ${output}°F`;
+    }
+    else if (type === "KtoC") {
+        output = input - 273;
+        result.innerText = `${input} K = ${output}°C`;
+    }
+    else if (type === "FtoC") {
+        output = (input - 32) * 5/9;
+        result.innerText = `${input}°F = ${output.toFixed(2)}°C`;
+    }
+}
+</script>
+
+    <script>
+        function checkAnswer(button, answer) {
+            let result = document.getElementById("result");
+            let card = document.getElementById("quizCard");
+
+            // reset all buttons
+            let buttons = card.querySelectorAll("button");
+            buttons.forEach(btn => btn.classList.remove("correct"));
+
+            if (answer === "correct") {
+                result.innerHTML = "✅ Correct! Nice job!";
+                button.classList.add("correct");
+            } else {
+                result.innerHTML = "❌ Try again!";
+                card.classList.add("shake");
+
+                setTimeout(() => {
+                    card.classList.remove("shake");
+                }, 400);
+            }
+        }
+    </script>
+
+</body>
+
+</html>

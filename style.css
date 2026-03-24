@@ -1,0 +1,662 @@
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #dbeeff;
+    overflow-x: hidden;
+}
+
+/* HERO ELECTRIC */
+.hero-electric {
+    position: relative;
+    text-align: center;
+    padding: 80px 20px;
+    overflow: hidden;
+}
+
+/* GLOWING TITLE */
+.glow-text {
+    font-size: 70px;
+    color: #ffffff;
+    text-shadow: 0 0 10px #60a5fa, 0 0 20px #3b82f6, 0 0 40px #3b82f6;
+    animation: glowPulse 2s infinite alternate;
+}
+
+@keyframes glowPulse {
+    from {
+        text-shadow: 0 0 10px #60a5fa;
+    }
+    to {
+        text-shadow: 0 0 25px #3b82f6, 0 0 50px #3b82f6;
+    }
+}
+
+/* SUBTITLE */
+.subtitle {
+    font-size: 18px;
+    color: #444;
+    margin-top: 10px;
+}
+
+/* ELECTRONS */
+.electrons span {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: #3b82f6;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #3b82f6;
+    animation: moveElectron 6s linear infinite;
+}
+
+/* DIFFERENT POSITIONS */
+.electrons span:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+.electrons span:nth-child(2) { top: 60%; left: 20%; animation-delay: 1s; }
+.electrons span:nth-child(3) { top: 30%; left: 80%; animation-delay: 2s; }
+.electrons span:nth-child(4) { top: 70%; left: 70%; animation-delay: 3s; }
+.electrons span:nth-child(5) { top: 50%; left: 50%; animation-delay: 4s; }
+
+/* MOVEMENT */
+@keyframes moveElectron {
+    0% { transform: translate(0, 0); }
+    50% { transform: translate(40px, -40px); }
+    100% { transform: translate(-20px, 30px); }
+}
+
+/* TAB BAR */
+.tab-bar {
+    display: flex;
+    background-color: #1e3a8a;
+    padding: 10px 10px 0 10px;
+}
+
+.tab {
+    background-color: #3b82f6;
+    color: white;
+    padding: 10px 20px;
+    margin-right: 5px;
+    border-radius: 10px 10px 0 0;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.tab:hover {
+    background-color: #60a5fa;
+}
+
+.tab.active {
+    background-color: #dbeeff;
+    color: #1e3a8a;
+    font-weight: bold;
+}
+
+/* CONTENT */
+.content {
+    padding: 40px;
+    min-height: 100vh;
+    position: relative;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 1.1rem;   /* scales with html */
+}
+
+/* TEXT */
+.center { text-align: center; }
+
+.title-medium {
+    font-size: 32px;
+    margin-top: 20px;
+    color: #1e3a8a;
+}
+
+.title-small {
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+.logo {
+    display: block;
+    margin: 60px auto 20px auto;
+    width: 180px;
+}
+
+/* MEMBERS */
+.members-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.member { text-align: center; }
+
+.member-photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #3b82f6;
+}
+
+/* FLOATING */
+.floating {
+    position: absolute;
+    font-size: 40px;
+    opacity: 0.15;
+    animation: float 6s infinite ease-in-out alternate;
+}
+
+@keyframes float {
+    from { transform: translateY(0px) translateX(0px); }
+    to { transform: translateY(-40px) translateX(20px); }
+}
+
+.rotate {
+    animation: rotate 8s infinite linear;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* ===================== */
+/* CARDS (for content) */
+/* ===================== */
+.card {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 15px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+     font-size: 1.15rem;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* ===================== */
+/* BUTTONS (quiz) */
+/* ===================== */
+button {
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background-color: #3b82f6;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 1rem;
+    padding: 12px 18px;
+}
+
+button:hover {
+    background-color: #60a5fa;
+}
+
+/* ===================== */
+/* QUIZ ANIMATION */
+/* ===================== */
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-8px); }
+    50% { transform: translateX(8px); }
+    75% { transform: translateX(-8px); }
+    100% { transform: translateX(0); }
+}
+
+/* START BUTTON */
+.start-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: #3b82f6;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+    box-shadow: 0 0 10px #3b82f6;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 21px; /* increase this to scale EVERYTHING */
+}
+/* HOVER = LIGHT UP */
+.start-btn:hover {
+    background: #60a5fa;
+    box-shadow: 0 0 20px #3b82f6, 0 0 40px #3b82f6;
+    transform: scale(1.05);
+}
+
+/* CLICK EFFECT */
+.start-btn:active {
+    transform: scale(0.95);
+}
+
+.start-btn {
+    animation: pulseGlow 2s infinite alternate;
+}
+
+@keyframes pulseGlow {
+    from { box-shadow: 0 0 10px #3b82f6; }
+    to { box-shadow: 0 0 25px #3b82f6, 0 0 50px #3b82f6; }
+}
+
+.shake {
+    animation: shake 0.4s;
+}
+
+.correct {
+    background-color: #22c55e !important;
+}
+
+/* ===================== */
+/* IMAGES */
+/* ===================== */
+.image {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    margin-top: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ===================== */
+/* VIDEO (responsive) */
+/* ===================== */
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* 16:9 */
+}
+
+.video-container iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+    color: #1e3a8a;
+}
+
+h1 {
+    font-size: 3rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.4rem;
+}
+
+.title-big {
+    font-size: 64px;
+    font-weight: 700;
+    margin-top: 80px;
+    color: #1d2baf;
+    letter-spacing: 1px;
+}
+
+.title-medium {
+    font-size: 34px;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.title-small {
+    font-size: 20px;
+    margin-top: 15px;
+    color: #444;
+}
+
+/* ===================== */
+/* ELECTRIC BACKGROUND */
+/* ===================== */
+.electric-bg {
+    position: relative;
+    background: linear-gradient(135deg, #dbeeff, #c7e0ff, #a5c8ff);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.hero-electric {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* ⚡ Static Electricity */
+.static-bg {
+    background: url("electric-bg.jpg") center/cover no-repeat;
+}
+
+/* 🧲 Magnetism */
+.magnet-bg {
+    background: url("magnet-bg.jpg") center/cover no-repeat;
+}
+
+/* 💥 Force */
+.force-bg {
+    background: url("force-bg.webp") center/cover no-repeat;
+}
+
+/* 🌡️ Thermal */
+.thermal-bg {
+    background: url("thermal-bg.webp") center/cover no-repeat;
+}
+
+.reference-bg {
+    background: url("reference-bg.avif") center/cover no-repeat;
+}
+
+.hero-electric::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 1;
+}
+
+.hero-electric h1,
+.hero-electric .start-btn {
+    position: relative;
+    z-index: 2;
+}
+
+/* SOFT GLOW LIGHT */
+.electric-bg::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(59,130,246,0.25);
+    border-radius: 50%;
+    filter: blur(80px);
+    top: -50px;
+    left: -50px;
+    animation: moveGlow 8s infinite alternate;
+}
+
+/* GRID ENERGY LINES */
+.electric-bg::after {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background-image: 
+        linear-gradient(rgba(59,130,246,0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(59,130,246,0.1) 1px, transparent 1px);
+    background-size: 40px 40px;
+    opacity: 0.5;
+}
+
+/* GLOW MOVEMENT */
+@keyframes moveGlow {
+    from { transform: translate(0,0); }
+    to { transform: translate(120px, 80px); }
+}
+
+.expand-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* MORE SPACE between cards */
+    margin-top: 20px;
+}
+
+/* CARD STYLE */
+.expand-card {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    color: white;
+    border-radius: 15px;
+    padding: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(59,130,246,0.5);
+}
+
+/* GLOW HOVER 🔥 */
+.expand-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px #3b82f6, 0 0 40px #3b82f6;
+}
+
+/* HEADER */
+.expand-header {
+    font-size: 20px, 1.3rem;
+    font-weight: 600;
+}
+
+
+.expand-content {
+    display: none;
+    margin-top: 10px;
+    animation: fadeIn 0.3s ease;
+    max-height: 0;
+    overflow: hidden;
+    transition: height 0.4s ease;
+    opacity: 0;
+    font-size: 1.05rem;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* OPEN STATE */
+.expand-card.open .expand-content {
+   max-height: 1000px; /* big enough for anything */
+    opacity: 1;
+    margin-top: 10px;
+    display: block;
+}
+
+/* EXTRA GLOW WHEN OPEN */
+.expand-card.open {
+    box-shadow: 0 0 25px #60a5fa, 0 0 60px #3b82f6;
+}
+
+.expand-header {
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.expand-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 15px;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,0.3), transparent);
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.expand-card:hover::before {
+    opacity: 1;
+}
+
+.expand-img {
+    width: auto;
+    height: 300px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+/* little zoom effect 🔥 */
+.expand-card.open .expand-img {
+    transform: scale(1.03);
+}
+
+.expand-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* more space between cards */
+}
+
+.expand-card {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    color: white;
+    border-radius: 15px;
+    padding: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(59,130,246,0.5);
+    position: relative;
+}
+
+.expand-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px #3b82f6, 0 0 40px #3b82f6;
+}
+
+.expand-header {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* ===================== */
+/* FORMULA LAYOUT */
+/* ===================== */
+/* ===================== */
+/* FORMULA ROW */
+/* ===================== */
+.formula-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* EACH FORMULA BOX */
+.formula-box {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT 🔥 */
+.formula-box:hover {
+    background: rgba(59,130,246,0.1);
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 0 15px rgba(59,130,246,0.4);
+}
+
+/* IMAGE */
+.formula-img {
+    width: 300px;
+    height: auto;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+/* IMAGE GLOW ON HOVER */
+.formula-box:hover .formula-img {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 10px #3b82f6);
+}
+
+/* TEXT */
+.formula-box p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* ⚡ GLOWING DIVIDER */
+.divider {
+    width: 3px;
+    height: 500px;
+    background: linear-gradient(to bottom, transparent, #3b82f6, transparent);
+    box-shadow: 0 0 10px #3b82f6;
+}
+
+/* 📱 MOBILE FIX */
+@media (max-width: 600px) {
+    .formula-row {
+        flex-direction: column;
+    }
+
+    .divider {
+        width: 100%;
+        height: 2px;
+    }
+}
+
+.temp-calculator {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.temp-calculator input,
+.temp-calculator select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+#result {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.card:nth-of-type(2) {
+    border: 2px solid #3b82f6;
+    box-shadow: 0 0 20px rgba(59,130,246,0.4);
+}
+
+.pdf-container {
+    width: 100%;
+    height: 500px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.pdf-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.references {
+    padding-left: 20px;
+}
+
+.references li {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}

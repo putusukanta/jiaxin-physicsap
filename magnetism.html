@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Magnetism</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="tab-bar">
+    <a href="index.html" class="tab">Home</a>
+    <a href="static.html" class="tab">Static Electricity</a>
+    <a href="magnetism.html" class="tab active">Magnetism</a>
+    <a href="force.html" class="tab">Force & Momentum</a>
+    <a href="thermal.html" class="tab">Thermal Physics</a>
+    <a href="references.html" class="tab">References</a>
+</div>
+
+<!-- HERO -->
+<div class="hero-electric magnet-bg">
+    <h1 class="glow-text">Magnetism</h1>
+    <a href="#start" class="start-btn">Start Learning</a>
+
+    <!-- floating symbols -->
+    <div class="floating" style="top:20%; left:10%;">N</div>
+    <div class="floating" style="top:60%; left:30%;">S</div>
+</div>
+
+<div class="content electric-bg" id="start">
+
+<div class="card">
+    <h2>Definition</h2>
+    <img src="definition-magnetism.jpg" class="card-img">
+    <p>
+        Magnetism is a force produced by magnets or moving electric charges, which causes attraction or repulsion between certain materials, especially iron, nickel, and cobalt.
+    </p>
+</div>
+
+<div class="card">
+    <h2>Basic Concepts</h2>
+    <ul>
+        <li><b>Cause:</b> Movement of electrons creates magnetic fields</li>
+        <li><b>Magnetic Poles:</b> North and South poles</li>
+        <li><b>Pole Behavior:</b> Opposites attract, likes repel</li>
+        <li><b>Magnetic Field:</b> Area around a magnet where force is felt</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>Real-Life Examples</h2>
+    <p>Click each card to explore!</p>
+
+    <div class="expand-container">
+
+        <div class="expand-card" onclick="toggleCard(this)">
+            <div class="expand-header">🧭 Compass</div>
+            <div class="expand-content">
+                <img src="compass.jpg" class="expand-img">
+                A compass needle aligns with Earth's magnetic field and points north.
+            </div>
+        </div>
+
+        <div class="expand-card" onclick="toggleCard(this)">
+            <div class="expand-header">🧲 Paper Clips</div>
+            <div class="expand-content">
+                <img src="paperclips.jpg" class="expand-img">
+                Magnets attract iron objects like paper clips.
+            </div>
+        </div>
+
+        <div class="expand-card" onclick="toggleCard(this)">
+            <div class="expand-header">🏠 Fridge Magnets</div>
+            <div class="expand-content">
+                <img src="fridge-magnet.webp" class="expand-img">
+                Magnets stick to refrigerators because they are made of magnetic materials.
+            </div>
+        </div>
+
+        <div class="expand-card" onclick="toggleCard(this)">
+            <div class="expand-header">🌍 Earth Magnet</div>
+            <div class="expand-content">
+                <img src="earth-magnetic.jpg" class="expand-img">
+                The Earth acts like a giant magnet with a magnetic field.
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="card">
+    <h2>How Magnetism is Created</h2>
+    <img src="how-magnet.png" class="card-img">
+    <ul>
+        <li><b>Rubbing:</b> Rubbing iron with a magnet</li>
+        <li><b>Electric Current:</b> Creates electromagnet</li>
+        <li><b>Induction:</b> Magnetizing by proximity</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>Key Differences</h2>
+    <ul>
+        <li><b>Permanent Magnet:</b> Always magnetic</li>
+        <li><b>Electromagnet:</b> Only magnetic with electricity</li>
+        <li><b>Magnetism vs Electricity:</b> Magnetism relates to moving charges</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>Applications & Dangers</h2>
+    <ul>
+        <li>Compasses for navigation</li>
+        <li>Magnets in machines and devices</li>
+        <li><b>Danger:</b> Can damage electronics</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>Safety Measures</h2>
+    <ul>
+        <li>Keep magnets away from electronics</li>
+        <li>Store safely away from children</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>Handout</h2>
+
+    <div class="pdf-container">
+        <iframe src="magnetism-theory.pdf"></iframe>
+    </div>
+    <a href="magnetism-theory.pdf" download class="start-btn">
+        Download Handout 📄
+    </a>
+    </div>
+
+<div class="card">
+    <h2>Watch This Video</h2>
+
+    <div class="video-container">
+        <iframe 
+            src="https://www.youtube.com/embed/SCnGfE7qxHc?si=xwog4B9uweESsKRc"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+    </div>
+</div>
+
+</div>
+
+<script>
+function toggleCard(card) {
+    let allCards = document.querySelectorAll(".expand-card");
+
+    allCards.forEach(c => {
+        if (c !== card) {
+            c.classList.remove("open");
+        }
+    });
+
+    card.classList.toggle("open");
+}
+</script>
+
+</body>
+</html>

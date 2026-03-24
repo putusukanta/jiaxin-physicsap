@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Static Electricity</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="tab-bar">
+        <a href="index.html" class="tab">Home</a>
+        <a href="static.html" class="tab active">Static Electricity</a>
+        <a href="magnetism.html" class="tab">Magnetism</a>
+        <a href="force.html" class="tab">Force & Momentum</a>
+        <a href="thermal.html" class="tab">Thermal Physics</a>
+        <a href="references.html" class="tab">References</a>
+    </div>
+
+    <div class="hero-electric static-bg">
+        <h1 class="glow-text">Static Electricity</h1>
+        <a href="#start" class="start-btn">Start Learning</a>
+
+        <!-- moving electrons -->
+        <div class="electrons">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <div class="content electric-bg" id="start">
+
+        <div class="card">
+            <h2>Definition</h2>
+            <img src="definition-static.jpg" class="card-img">
+            <p>
+                Static electricity is the buildup of electrical charge on the surface of an object.
+                It usually occurs due to friction, where electrons are transferred from one material to another.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Key Concepts</h2>
+            <ul>
+                <li><b>Friction:</b> Rubbing materials transfers electrons</li>
+                <li><b>Stationary Charge:</b> Charges stay in one place</li>
+                <li><b>Charge Interaction:</b> Opposite charges attract, like charges repel</li>
+                <li><b>Discharge:</b> Sudden release of charge (spark or shock)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Real-Life Examples</h2>
+            <p>Click each card to know more details!</p>
+
+            <div class="expand-container">
+
+                <div class="expand-card" onclick="toggleCard(this)">
+                    <div class="expand-header">Hair stands up</div>
+                    <div class="expand-content">
+                        <img src="hair-static.jpg" class="expand-img">
+                        When you rub your hair, electrons build up and repel each other, making hair strands push away.
+                    </div>
+                </div>
+
+                <div class="expand-card" onclick="toggleCard(this)">
+                    <div class="expand-header">Balloon sticks to wall</div>
+                    <div class="expand-content">
+                        <img src="balloon-static.jpg" class="expand-img">
+                        The balloon gains electrons and attracts opposite charges on the wall.
+                    </div>
+                </div>
+
+                <div class="expand-card" onclick="toggleCard(this)">
+                    <div class="expand-header">Small shock</div>
+                    <div class="expand-content">
+                        <img src="smallshockmetal.jpg" class="expand-img">
+                        Built-up charge suddenly jumps when touching metal, causing a spark.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>How Static Electricity is Generated</h2>
+            <img src="generated-static.png" class="card-img">
+            <ul>
+                <li><b>Rubbing:</b> Balloon on hair</li>
+                <li><b>Separation:</b> Pulling clothes apart</li>
+                <li><b>Walking:</b> Shoes on carpet</li>
+            </ul>
+        </div>
+
+        <div class="card">
+    <h2>Charging Methods</h2>
+    <img src="charging-methods.jpg" class="card-img">
+    <ul>
+        <li><b>Friction (Triboelectric Effect):</b> Electrons are transferred when two materials are rubbed together. Some materials attract electrons more strongly (electron affinity). Example: rubber gains electrons, glass loses electrons.</li>
+
+        <li><b>Conduction:</b> Charge is transferred through direct contact. Electrons flow until both objects reach equilibrium.</li>
+
+        <li><b>Induction:</b> Charging without contact. A charged object is brought near, causing electrons to rearrange. With grounding, the object can gain an opposite charge.</li>
+    </ul>
+</div>
+
+        <div class="card">
+            <h2>Static vs Current Electricity</h2>
+        <img src="staticvscurrent.webp" class="card-img">
+            <ul>
+                <li><b>Static:</b> Charges stay still (insulator)</li>
+                <li><b>Current:</b> Charges flow (conductor)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+    <h2>Conductors vs Insulators</h2>
+
+    <ul>
+        <img src="conductor-insulator.png" class="card-img">
+        <li><b>Conductors:</b> Materials like metals that have free electrons, allowing charge to move easily. Charges spread across the surface.</li>
+
+        <li><b>Insulators:</b> Materials like rubber or plastic where electrons are tightly bound, so charge stays in one place.</li>
+        <img src="semiconductor.png" class="card-img">
+        <li><b>Semiconductors:</b> Materials that behave between conductors and insulators depending on temperature or conditions.</li>
+    </ul>
+    </div>
+
+    <div class="card">
+    <h2>Electric Field</h2>
+    <img src="electric-field.jpg" class="card-img">
+    <p>
+        An electric field is a region where a charge experiences a force.
+        The direction of the field is defined as the direction a positive charge would move.
+    </p>
+
+    <ul>
+        <li>Field lines start from positive and end at negative</li>
+        <li>Field lines never cross</li>
+        <li>Closer lines mean a stronger field</li>
+        <li>Uniform fields have parallel and evenly spaced lines</li>
+    </ul>
+</div>
+
+        <div class="card">
+            <h2>Applications & Dangers</h2>
+
+            <p><b>Applications:</b></p>
+            <ul>
+                <li>Photocopiers</li>
+                <li>Electrostatic air filters</li>
+                <li>Spray painting</li>
+            </ul>
+
+            <p><b>Dangers:</b></p>
+            <ul>
+                <li>Can ignite fuel vapors</li>
+                <li>Can damage electronics</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Safety Measures</h2>
+            <ul>
+                <li><b>Grounding:</b> Transfers charge safely to Earth</li>
+                <li><b>Humidity:</b> Moist air reduces static buildup</li>
+            </ul>
+        </div>
+
+        <div class="card">
+    <h2>Coulomb’s Law</h2>
+
+    <p><b>Formula:</b> F = k × (q₁ × q₂) / r²</p>
+
+    <ul>
+        <li>F = force between charges</li>
+        <li>k = 9.0 × 10⁹ Nm²/C²</li>
+        <li>q₁, q₂ = charges</li>
+        <li>r = distance between charges</li>
+    </ul>
+
+    <p>
+        Key idea: The force decreases rapidly as distance increases. 
+        If distance doubles, force becomes one-fourth.
+    </p>
+</div>
+
+        <div class="card" id="quizCard">
+            <h2>Mini Quiz</h2>
+
+            <p>What is the main cause of static electricity?</p>
+
+            <button onclick="checkAnswer(this, 'wrong')">Heat</button>
+            <button onclick="checkAnswer(this, 'correct')">Friction</button>
+            <button onclick="checkAnswer(this, 'wrong')">Light</button>
+
+            <p id="result"></p>
+        </div>
+
+        <div class="card">
+    <h2>Handout</h2>
+
+    <div class="pdf-container">
+        <iframe src="static-electricity-theory.pdf"></iframe>
+    </div>
+    <a href="static-electricity-theory.pdf" download class="start-btn">
+        Download Handout 📄
+    </a>
+    </div>
+
+        <!-- VIDEO -->
+        <div class="card">
+            <h2>Watch This Video</h2>
+
+            <div class="video-container">
+                <iframe 
+                    src="https://www.youtube.com/embed/owla5xPR268"
+                    frameborder="0"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+
+        <div class="floating" style="top:20%; left:10%;">+</div>
+        <div class="floating" style="top:60%; left:30%;">−</div>
+
+    </div>
+
+    <script>
+        function checkAnswer(button, answer) {
+            let result = document.getElementById("result");
+            let card = document.getElementById("quizCard");
+
+            // reset all buttons
+            let buttons = card.querySelectorAll("button");
+            buttons.forEach(btn => btn.classList.remove("correct"));
+
+            if (answer === "correct") {
+                result.innerHTML = "✅ Correct! Nice job!";
+                button.classList.add("correct");
+            } else {
+                result.innerHTML = "❌ Try again!";
+                card.classList.add("shake");
+
+                setTimeout(() => {
+                    card.classList.remove("shake");
+                }, 400);
+            }
+        }
+    </script>
+
+    <script>
+        function toggleCard(card) {
+            let allCards = document.querySelectorAll(".expand-card");
+
+            allCards.forEach(c => {
+                if (c !== card) {
+                    c.classList.remove("open");
+                }
+            });
+
+            card.classList.toggle("open");
+        }
+    </script>
+
+</body>
+</html>
